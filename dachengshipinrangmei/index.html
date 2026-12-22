@@ -1,0 +1,990 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大成视频_高清影视资源在线观看_短视频创作平台</title>
+<meta name="description" content="大成视频是集高清影像播放、短视频创作与影视资源检索于一体的影像内容平台，提供专题片、纪录片、品牌短片与影像资讯。">
+<meta name="keywords" content="大成视频,高清影视资源,短视频创作,影像平台,纪录片,专题片">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="canonical" href="https://www.dachengshipin.example/">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-dark:#16379b;
+  --brand-soft:#e8eefc;
+  --accent:#ff6a3d;
+  --accent-soft:#fff0e9;
+  --ink:#151b2b;
+  --ink-2:#3d475e;
+  --ink-3:#6b7690;
+  --line:#dfe4f0;
+  --bg:#f6f8fd;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,27,43,.08);
+  --shadow-lg:0 18px 50px rgba(21,27,43,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{margin:0;padding:0;list-style:none;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px;}
+
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+
+/* ---------- 顶部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:.45rem;white-space:nowrap;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--brand));
+  display:inline-block;
+}
+.nav-menu{display:flex;align-items:center;gap:.25rem;flex-wrap:wrap;}
+.nav-menu a{
+  display:inline-block;padding:.45rem .7rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-2);transition:background .25s,color .25s;
+}
+.nav-menu a:hover{background:var(--brand-soft);color:var(--brand-dark);}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.35rem .65rem;font-size:1.05rem;color:var(--brand-dark);
+}
+.header-cta{
+  background:var(--brand);color:#fff;padding:.5rem 1rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;transition:background .25s,transform .25s;
+}
+.header-cta:hover{background:var(--brand-dark);transform:translateY(-1px);}
+
+/* ---------- 英雄区 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0f1d4d 0%,#1f4fd8 55%,#4a7bff 100%);
+  color:#fff;
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.8rem,6vw,4.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;
+  background:radial-gradient(circle at 30% 0%,rgba(255,106,61,.35),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;display:grid;
+  grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.32rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.02em;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,2.9rem);line-height:1.28;margin:.9rem 0 .8rem;
+  font-weight:800;letter-spacing:.01em;
+}
+.hero p.lead{
+  font-size:clamp(1rem,1.5vw,1.1rem);color:rgba(255,255,255,.9);margin:0 0 1.4rem;
+  max-width:38rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;}
+.btn-primary{
+  background:#fff;color:var(--brand-dark);font-weight:700;
+  padding:.72rem 1.5rem;border-radius:999px;border:none;font-size:.98rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.22);}
+.btn-ghost{
+  background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55);
+  padding:.7rem 1.35rem;border-radius:999px;font-size:.98rem;transition:background .25s;
+}
+.btn-ghost:hover{background:rgba(255,255,255,.16);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.9rem;flex-wrap:wrap;}
+.hero-stats .num{font-size:1.4rem;font-weight:800;display:block;line-height:1.2;}
+.hero-stats .lab{font-size:.82rem;color:rgba(255,255,255,.78);}
+.hero-visual{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.25);aspect-ratio:4/3;background:#0e1838;
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover;}
+
+/* ---------- 通用区块 ---------- */
+.section{padding:clamp(2.6rem,5vw,4.2rem) 0;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand);background:var(--brand-soft);padding:.22rem .7rem;border-radius:6px;
+  text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.45rem,2.6vw,2rem);line-height:1.35;margin:.75rem 0 .5rem;font-weight:800;
+}
+.section-head p{color:var(--ink-2);margin:0;}
+
+/* ---------- 功能卡片 ---------- */
+.feature-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.2rem;
+}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c9d4f2;}
+.card .icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.25rem;margin-bottom:.9rem;
+}
+.card h3{font-size:1.08rem;margin:0 0 .5rem;font-weight:700;}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem;}
+
+/* ---------- 内容筛选 ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.6rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;transition:all .25s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{display:flex;gap:.5rem;align-items:center;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  min-width:12rem;background:#fff;color:var(--ink);transition:border-color .25s,box-shadow .25s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,79,216,.15);outline:none;}
+
+.media-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:1.3rem;
+}
+.media-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;
+}
+.media-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);}
+.media-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe4f0;}
+.media-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.media-card:hover .media-thumb img{transform:scale(1.06);}
+.media-thumb .kind{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,29,77,.82);color:#fff;
+  font-size:.75rem;padding:.18rem .6rem;border-radius:6px;letter-spacing:.02em;
+}
+.media-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.6rem;flex:1;}
+.media-body h3{font-size:1.02rem;margin:0;font-weight:700;line-height:1.5;}
+.media-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1;}
+.media-meta{display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:var(--ink-3);}
+.media-actions{display:flex;gap:.5rem;align-items:center;}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .8rem;
+  font-size:.82rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .25s;
+}
+.like-btn:hover{color:var(--accent);border-color:var(--accent);}
+.like-btn.liked{background:var(--accent-soft);color:#c8410f;border-color:var(--accent);}
+.fav-btn:hover{color:var(--brand);border-color:var(--brand);}
+.fav-btn.faved{background:var(--brand-soft);color:var(--brand-dark);border-color:var(--brand);}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2.5rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ---------- 双栏图文 ---------- */
+.split{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.split.reverse{grid-template-columns:.95fr 1.05fr;}
+.split-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.split-text h2{font-size:clamp(1.4rem,2.4vw,1.85rem);margin:.6rem 0 .9rem;font-weight:800;line-height:1.38;}
+.split-text p{color:var(--ink-2);margin:0 0 .9rem;}
+.check-list li{position:relative;padding-left:1.6rem;margin-bottom:.5rem;color:var(--ink-2);font-size:.95rem;}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* ---------- 数据条 ---------- */
+.stat-band{
+  background:linear-gradient(120deg,#132a6e,#1f4fd8);color:#fff;border-radius:22px;
+  padding:clamp(1.6rem,3.5vw,2.6rem);display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1.4rem;text-align:center;
+}
+.stat-band .num{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:800;display:block;line-height:1.2;}
+.stat-band .lab{font-size:.86rem;color:rgba(255,255,255,.8);}
+
+/* ---------- 时间线 / 资讯 ---------- */
+.timeline{display:grid;gap:1rem;}
+.tl-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1.05rem 1.25rem;transition:box-shadow .3s,transform .3s;
+}
+.tl-item:hover{box-shadow:var(--shadow);transform:translateX(4px);}
+.tl-date{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.03em;}
+.tl-item h3{font-size:1rem;margin:.25rem 0 .35rem;font-weight:700;}
+.tl-item p{margin:0;font-size:.92rem;color:var(--ink-2);}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .25s;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .arrow{color:var(--brand);transition:transform .3s;font-size:.9rem;}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;padding:0 1.2rem;}
+.faq-a.open{max-height:24rem;padding:0 1.2rem 1.1rem;}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.93rem;}
+
+/* ---------- 评论 ---------- */
+.comment-box{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+}
+.comment-user{display:flex;gap:.9rem;align-items:flex-start;}
+.avatar{
+  width:2.7rem;height:2.7rem;border-radius:50%;flex:none;
+  background:linear-gradient(135deg,var(--brand),#6f9bff);color:#fff;
+  display:grid;place-items:center;font-weight:700;
+}
+.comment-user .name{font-weight:700;font-size:.95rem;}
+.comment-user .role{font-size:.8rem;color:var(--ink-3);}
+.comment-text{margin:.7rem 0 0;font-size:.95rem;color:var(--ink-2);}
+.comment-more{max-height:0;overflow:hidden;transition:max-height .4s ease;}
+.comment-more.open{max-height:40rem;}
+.comment-more p{font-size:.93rem;color:var(--ink-2);margin:.7rem 0 0;}
+.inline-btn{
+  margin-top:.9rem;background:var(--brand-soft);color:var(--brand-dark);border:1px solid var(--line);
+  border-radius:999px;padding:.42rem 1rem;font-size:.86rem;font-weight:600;transition:all .25s;
+}
+.inline-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* ---------- 表单区 ---------- */
+.join{
+  background:var(--white);border:1px solid var(--line);border-radius:22px;
+  padding:clamp(1.6rem,3.5vw,2.6rem);box-shadow:var(--shadow);
+}
+.join-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;}
+.join h2{font-size:clamp(1.35rem,2.3vw,1.8rem);margin:.5rem 0 .8rem;font-weight:800;}
+.join p{color:var(--ink-2);margin:0 0 1rem;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+.form-row input{
+  flex:1;min-width:12rem;border:1px solid var(--line);border-radius:10px;padding:.65rem .9rem;
+  font-size:.92rem;color:var(--ink);transition:border-color .25s,box-shadow .25s;
+}
+.form-row input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,79,216,.15);outline:none;}
+.form-msg{font-size:.85rem;color:var(--brand-dark);margin-top:.6rem;min-height:1.2rem;}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:#0f1a3a;color:#c8d3f0;padding:clamp(2.2rem,4vw,3.3rem) 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;font-weight:700;}
+.site-footer p{font-size:.88rem;color:#a9b7dd;margin:0 0 .8rem;line-height:1.8;}
+.site-footer a{color:#c8d3f0;font-size:.88rem;display:inline-block;padding:.16rem 0;transition:color .25s;}
+.site-footer a:hover{color:#fff;}
+.footer-line{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8d9cc6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* ---------- 浮动按钮 / Toast ---------- */
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.05rem;display:grid;place-items:center;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:all .3s;z-index:70;
+}
+.back-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.back-top:hover{background:var(--brand-dark);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:all .3s;z-index:90;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-visual{order:-1;aspect-ratio:16/9;}
+  .split,.split.reverse{grid-template-columns:1fr;}
+  .split.reverse .split-img{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .join-grid{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  body{font-size:.97rem;}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  .nav-menu{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.15rem;
+    box-shadow:0 12px 26px rgba(21,27,43,.12);
+    display:none;
+  }
+  .nav-menu.open{display:flex;}
+  .nav-menu a{padding:.65rem .8rem;border-radius:10px;}
+  .header-cta{display:none;}
+  .hero{padding:2rem 0 2.4rem;}
+  .hero-stats{gap:1.1rem;}
+  .media-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem;}
+  .filter-bar{flex-direction:column;align-items:stretch;}
+  .search-box input{width:100%;min-width:0;}
+  .search-box{width:100%;}
+  .search-box .tag-btn{flex:none;}
+}
+@media (max-width:420px){
+  .logo{font-size:1.16rem;}
+  .hero h1{font-size:1.6rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo"><span class="dot" aria-hidden="true"></span>大成视频</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="展开或收起导航菜单">☰ 菜单</button>
+    <nav id="navMenu" class="nav-menu" aria-label="主导航">
+      <a href="#features">平台能力</a>
+      <a href="#library">影像库</a>
+      <a href="#studio">创作工坊</a>
+      <a href="#news">影像资讯</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join" class="header-cta">立即体验</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hero-badge">● 高清影像 · 持续更新 · 2026 影像季</span>
+      <h1>大成视频，让每一段画面都被认真对待</h1>
+      <p class="lead">大成视频集高清播放、资源检索、短视频创作与影像社区于一体，覆盖纪录片、专题片、品牌短片与影像资讯。无论是创作者寻找素材，还是观众寻找好片，这里都能找到清晰可靠的影像入口。</p>
+      <div class="hero-actions">
+        <a href="#library" class="btn-primary">浏览影像库</a>
+        <a href="#studio" class="btn-ghost">了解创作工坊</a>
+      </div>
+      <div class="hero-stats">
+        <div><span class="num">12.6万+</span><span class="lab">在库影像条目</span></div>
+        <div><span class="num">4800+</span><span class="lab">合作创作者</span></div>
+        <div><span class="num">98.7%</span><span class="lab">播放流畅度</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80" alt="大成视频影像工作室内景，导演正在监视器前检查高清画面" loading="eager" width="900" height="675">
+    </div>
+  </div>
+</section>
+
+<section class="section" id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Platform</span>
+      <h2>大成视频的四个核心能力</h2>
+      <p>从内容发现到后期处理，大成视频用一套连贯的流程把影像管理、观看与创作串起来，减少重复劳动，把注意力还给画面本身。</p>
+    </div>
+    <div class="feature-grid">
+      <article class="card">
+        <div class="icon" aria-hidden="true">▶</div>
+        <h3>高清流畅播放</h3>
+        <p>支持多码率自适应播放，弱网环境也能稳定出画。大成视频对长片与短视频做了分段预加载优化，拖动进度条后重新缓冲时间更短。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">⌕</div>
+        <h3>精细资源检索</h3>
+        <p>按题材、时长、画幅、拍摄场景多维筛选，配合标签组合检索，大成视频帮助编辑在几秒内定位可复用镜头。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">✎</div>
+        <h3>创作工坊</h3>
+        <p>在浏览器中完成粗剪、字幕、色彩预设与导出。大成视频创作工坊内置横竖版双时间线，成片可一键发布到影像库。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">◈</div>
+        <h3>版权与素材存档</h3>
+        <p>每条素材记录来源、授权范围与使用有效期，大成视频提供可追溯的素材存档，让团队协作有据可查。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="library" style="background:#eef2fb;">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Library</span>
+      <h2>影像库：可检索、可比对的精选内容</h2>
+      <p>下面的影像条目覆盖纪录片、专题片、品牌短片与城市漫游。你可以用标签筛选或在搜索框输入片名关键词，结果会即时刷新。</p>
+    </div>
+
+    <div class="filter-bar">
+      <div class="tags" id="tagFilter" role="group" aria-label="按题材筛选影像">
+        <button class="tag-btn" data-tag="all" aria-pressed="true">全部</button>
+        <button class="tag-btn" data-tag="纪录片" aria-pressed="false">纪录片</button>
+        <button class="tag-btn" data-tag="专题片" aria-pressed="false">专题片</button>
+        <button class="tag-btn" data-tag="品牌短片" aria-pressed="false">品牌短片</button>
+        <button class="tag-btn" data-tag="城市漫游" aria-pressed="false">城市漫游</button>
+      </div>
+      <div class="search-box">
+        <label for="searchInput" style="position:absolute;left:-9999px;">搜索影像条目</label>
+        <input type="search" id="searchInput" placeholder="搜索片名、导演或场景关键词…" autocomplete="off">
+      </div>
+    </div>
+
+    <div class="media-grid" id="mediaGrid">
+      <article class="media-card" data-tag="纪录片" data-key="河岸线 纪录片 长镜头">
+        <div class="media-thumb">
+          <span class="kind">纪录片</span>
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=80" alt="大成视频纪录片《河岸线》镜头：晨雾中的河流与岸边芦苇" loading="lazy" width="700" height="437">
+        </div>
+        <div class="media-body">
+          <h3>河岸线 · 四季长镜头</h3>
+          <p>以四季为轴记录一条河流的日常，大成视频团队用固定机位呈现水位与光线的细微变化，适合作为自然题材的参考样片。</p>
+          <div class="media-meta">
+            <span>28 分钟</span><span>4K</span>
+          </div>
+          <div class="media-actions">
+            <button class="like-btn" data-like="0" aria-label="点赞此影像">♥ <span class="cnt">126</span></button>
+            <button class="fav-btn" aria-pressed="false" aria-label="收藏此影像">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="media-card" data-tag="专题片" data-key="工厂 智能制造 专题片">
+        <div class="media-thumb">
+          <span class="kind">专题片</span>
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=700&q=80" alt="大成视频专题片画面：智能制造车间内的机械臂与工程师" loading="lazy" width="700" height="437">
+        </div>
+        <div class="media-body">
+          <h3>智造一线 · 车间十二时辰</h3>
+          <p>跟随一条生产线完成一次完整的班次记录，大成视频把镜头放在工位之间，用同期声还原真实的生产节奏。</p>
+          <div class="media-meta">
+            <span>36 分钟</span><span>1080P</span>
+          </div>
+          <div class="media-actions">
+            <button class="like-btn" data-like="0" aria-label="点赞此影像">♥ <span class="cnt">89</span></button>
+            <button class="fav-btn" aria-pressed="false" aria-label="收藏此影像">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="media-card" data-tag="品牌短片" data-key="品牌 咖啡 手冲 短片">
+        <div class="media-thumb">
+          <span class="kind">品牌短片</span>
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=80" alt="大成视频品牌短片画面：吧台手冲咖啡的水流与蒸汽特写" loading="lazy" width="700" height="437">
+        </div>
+        <div class="media-body">
+          <h3>一杯的旅程 · 品牌叙事短片</h3>
+          <p>从生豆到杯中，大成视频用微距与自然光讲述烘焙曲线，适合作为品牌短片分镜与调色参考。</p>
+          <div class="media-meta">
+            <span>3 分 40 秒</span><span>4K</span>
+          </div>
+          <div class="media-actions">
+            <button class="like-btn" data-like="0" aria-label="点赞此影像">♥ <span class="cnt">204</span></button>
+            <button class="fav-btn" aria-pressed="false" aria-label="收藏此影像">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="media-card" data-tag="城市漫游" data-key="城市 夜色 街头 漫游">
+        <div class="media-thumb">
+          <span class="kind">城市漫游</span>
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=700&q=80" alt="大成视频城市漫游画面：傍晚高架桥下的城市车流与霓虹灯" loading="lazy" width="700" height="437">
+        </div>
+        <div class="media-body">
+          <h3>暮色街区 · 一镜到底</h3>
+          <p>手持稳定器沿街慢行十五分钟，大成视频保留环境声与呼吸节奏，呈现城市傍晚的真实纹理。</p>
+          <div class="media-meta">
+            <span>15 分钟</span><span>4K</span>
+          </div>
+          <div class="media-actions">
+            <button class="like-btn" data-like="0" aria-label="点赞此影像">♥ <span class="cnt">158</span></button>
+            <button class="fav-btn" aria-pressed="false" aria-label="收藏此影像">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="media-card" data-tag="纪录片" data-key="纪录片 山野 徒步 云海">
+        <div class="media-thumb">
+          <span class="kind">纪录片</span>
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=80" alt="大成视频纪录片画面：山脊云海与徒步者的剪影" loading="lazy" width="700" height="437">
+        </div>
+        <div class="media-body">
+          <h3>山脊之上 · 海拔记录</h3>
+          <p>大成视频摄制组用三天完成一次高海拔徒步跟拍，重点记录风、云雾与人的呼吸，素材适合自然类专题引用。</p>
+          <div class="media-meta">
+            <span>42 分钟</span><span>4K</span>
+          </div>
+          <div class="media-actions">
+            <button class="like-btn" data-like="0" aria-label="点赞此影像">♥ <span class="cnt">97</span></button>
+            <button class="fav-btn" aria-pressed="false" aria-label="收藏此影像">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="media-card" data-tag="专题片" data-key="专题片 手作 匠人 木工">
+        <div class="media-thumb">
+          <span class="kind">专题片</span>
+          <img src="https://images.unsplash.com/photo-1503640538573-7c459a1b6a8f?auto=format&fit=crop&w=700&q=80" alt="大成视频专题片画面：匠人在木工坊中打磨木料的手部特写" loading="lazy" width="700" height="437">
+        </div>
+        <div class="media-body">
+          <h3>手作的刻度 · 匠人访谈</h3>
+          <p>记录一位木作匠人的完整制作流程，大成视频把访谈拆成段落嵌入工序，让观众跟着镜头理解工具与手感。</p>
+          <div class="media-meta">
+            <span>31 分钟</span><span>1080P</span>
+          </div>
+          <div class="media-actions">
+            <button class="like-btn" data-like="0" aria-label="点赞此影像">♥ <span class="cnt">132</span></button>
+            <button class="fav-btn" aria-pressed="false" aria-label="收藏此影像">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="studio">
+  <div class="wrap">
+    <div class="split">
+      <div class="split-text">
+        <span class="eyebrow">Studio</span>
+        <h2>创作工坊：把想法更快变成成片</h2>
+        <p>大成视频创作工坊面向影像工作者设计，界面以时间线为核心，支持横版与竖版项目并存。导入素材后自动生成代理文件，拖动预览几乎没有等待感。</p>
+        <p>工坊内置字幕识别、字幕校正、强度一致的调色预设以及音量归一化，处理完成即可选择分辨率与码率导出，也可直接存入大成视频影像库的私有空间。</p>
+        <ul class="check-list">
+          <li>横竖双时间线切换，导出时自动适配平台画幅</li>
+          <li>素材自动打点：按镜头稳定性与亮度波动生成可用片段</li>
+          <li>团队评审：时间码定位批注，评论直接落在画面位置</li>
+          <li>版本回溯：保留每次导出的参数记录，方便比对重出</li>
+        </ul>
+      </div>
+      <div class="split-img">
+        <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=80" alt="大成视频创作工坊时间线界面示意：剪辑师在双屏前调整素材轨道" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="wrap">
+    <div class="stat-band">
+      <div><span class="num">1.4 秒</span><span class="lab">平均起播时间</span></div>
+      <div><span class="num">26 种</span><span class="lab">可选调色预设</span></div>
+      <div><span class="num">7 天</span><span class="lab">私有素材保留期</span></div>
+      <div><span class="num">4 端</span><span class="lab">网页 / 手机 / 平板 / 电视</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="news" style="background:#eef2fb;">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Journal</span>
+      <h2>影像资讯与平台动态</h2>
+      <p>这里汇总大成视频的版本更新、影像季活动与拍摄经验分享，帮助创作者跟踪平台能力变化。</p>
+    </div>
+    <div class="timeline">
+      <article class="tl-item">
+        <span class="tl-date">2026 年 12 月 1 日</span>
+        <h3>大成视频「冬藏影像季」开启征片</h3>
+        <p>本次征片聚焦冬日街景、室内手艺与节气记录三类题材，入选作品将在影像库首页专题区展示，并有机会获得创作工坊高级时长体验。</p>
+      </article>
+      <article class="tl-item">
+        <span class="tl-date">2026 年 11 月 18 日</span>
+        <h3>播放器 5.2 版本上线，弱网缓冲改善</h3>
+        <p>新版播放器重写了分段预加载逻辑，在移动网络下拖动进度条后的重新缓冲时间平均缩短约三成，同时新增画面比例锁定选项。</p>
+      </article>
+      <article class="tl-item">
+        <span class="tl-date">2026 年 11 月 4 日</span>
+        <h3>创作工坊支持批量字幕导入</h3>
+        <p>创作者可以一次性导入多条字幕文件并自动对齐时间线，字体样式与安全边距的设置会按项目保存，下一次打开直接沿用。</p>
+      </article>
+      <article class="tl-item">
+        <span class="tl-date">2026 年 10 月 21 日</span>
+        <h3>影像库新增「场景标签」检索</h3>
+        <p>大成视频影像库为部分条目补充了场景维度标签，例如黄昏、雨夜、室内逆光等，编辑可按光线与氛围快速筛出可用镜头。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="split reverse">
+      <div class="split-img">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80" alt="大成视频观片会现场：观众在投影屏幕前讨论画面构图" loading="lazy" width="900" height="600">
+      </div>
+      <div class="split-text">
+        <span class="eyebrow">Community</span>
+        <h2>影像社区：在观看里学习，在讨论里打磨</h2>
+        <p>大成视频定期组织线上观片会与镜头拆解活动。每一期选定一条影像条目，由作者或编辑拆解机位选择、剪辑节奏与声音处理方式，参与者可在评论区分时间码提问。</p>
+        <p>社区重视具体而克制的讨论：我们鼓励用画面语言描述感受，例如光比、景别变化与节奏停顿，而非笼统的评价。这样的讨论记录会沉淀在条目下方，成为后来者的参考。</p>
+        <div class="comment-box" style="margin-top:1.2rem;">
+          <div class="comment-user">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div>
+              <div class="name">林一舟 <span class="role">· 大成视频编辑</span></div>
+              <p class="comment-text">主持 12 月观片会，重点聊长镜头里的节奏控制与同期声取舍，欢迎带上你的问题。</p>
+            </div>
+          </div>
+          <div class="comment-more" id="commentMore">
+            <p>第 03:42 处机位略微抬高，让河流占据画面上三分之一，视线自然落到远岸的树线上；第 11:08 的长镜头没有剪断，是刻意保留了一次真实的风声变化，这种不完美的细节反而让片子更可信。</p>
+            <p>如果你正在拍摄同类题材，建议先在勘察阶段固定一个机位，连续拍满一整天，再决定是否需要多机位补充。这往往比一开始就铺开设备更能找到片子的骨架。</p>
+          </div>
+          <button class="inline-btn" id="commentToggle" aria-expanded="false">展开完整点评</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq" style="background:#eef2fb;">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>常见问答</h2>
+      <p>关于大成视频的使用方式、画质与素材授权，这里集中回答出现频率最高的问题。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">大成视频需要安装客户端吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>不需要。大成视频网页端在主流浏览器中即可完整使用播放、检索与创作工坊功能，手机端也直接通过浏览器访问并自适应排版。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">影像库里的素材可以直接用于商业项目吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>每条条目都标注了授权范围与有效期。标注为「可商用」的素材在有效期内可用于商业成片，正式发布前请在大成视频的个人中心核对授权记录并保留截图。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">创作工坊导出会不会明显压缩画质？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>工坊提供按分辨率与码率手动指定的导出选项。建议先按目标发布平台选择档位，导出前可预览单帧画质，确认细节后再批量输出。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何把我的作品加入大成视频影像库？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>在创作工坊完成导出后选择「提交至影像库」，填写题材、时长与授权说明即可。编辑会在三个工作日内完成审核并通过站内通知反馈结果。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">观看时卡顿怎么办？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>优先检查网络是否稳定，或在播放器右下角手动切换较低码率。大成视频会按当前带宽自动选择清晰度，若长时间缓冲，可以刷新页面重新建立连接。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="join">
+  <div class="wrap">
+    <div class="join">
+      <div class="join-grid">
+        <div>
+          <span class="eyebrow">Join</span>
+          <h2>订阅大成视频影像周报</h2>
+          <p>每周一封邮件，包含新增影像条目、创作工坊功能更新、观片会预告以及值得一看的镜头拆解。我们只发送与影像内容有关的信息，你可以随时退订。</p>
+          <p style="font-size:.86rem;color:var(--ink-3);">已有 12,000 位影像工作者订阅。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <div class="form-row">
+              <label for="subEmail" style="position:absolute;left:-9999px;">邮箱地址</label>
+              <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" required>
+              <button type="submit" class="btn-primary" style="background:var(--brand);color:#fff;">订阅</button>
+            </div>
+            <div class="form-msg" id="subMsg" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>大成视频</h3>
+        <p>大成视频关注影像本身的质量与可用性，提供高清播放、资源检索、创作工坊与影像社区服务，帮助创作者与观众更高效地找到并理解一段画面。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#features">平台能力</a><br>
+        <a href="#library">影像库</a><br>
+        <a href="#studio">创作工坊</a><br>
+        <a href="#news">影像资讯</a>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <a href="#library">纪录片</a><br>
+        <a href="#library">专题片</a><br>
+        <a href="#library">品牌短片</a><br>
+        <a href="#library">城市漫游</a>
+      </div>
+      <div>
+        <h3>帮助</h3>
+        <a href="#faq">常见问答</a><br>
+        <a href="#join">订阅周报</a><br>
+        <button class="tag-btn" id="copyLink" style="margin-top:.5rem;">复制本页链接</button>
+      </div>
+    </div>
+    <div class="footer-line">
+      <span>© 2026 大成视频 · 高清影像内容平台</span>
+      <span>影像记录 · 认真呈现</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- 标签筛选 + 搜索 ---------- */
+  var tagFilter = document.getElementById('tagFilter');
+  var activeTag = 'all';
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#mediaGrid .media-card'));
+  var grid = document.getElementById('mediaGrid');
+  var emptyTip = document.createElement('div');
+  emptyTip.className = 'empty-tip';
+  emptyTip.textContent = '没有找到匹配的影像条目，换个关键词或切回「全部」试试。';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || (tag === activeTag);
+      var kwOk = !kw || key.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      if(!grid.contains(emptyTip)) grid.appendChild(emptyTip);
+    }else if(grid.contains(emptyTip)){
+      grid.removeChild(emptyTip);
+    }
+  }
+
+  tagFilter.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    activeTag = btn.getAttribute('data-tag');
+    Array.prototype.forEach.call(tagFilter.querySelectorAll('.tag-btn'), function(b){
+      b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+    });
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var cntEl = likeBtn.querySelector('.cnt');
+      var num = parseInt(cntEl.textContent, 10);
+      var liked = likeBtn.classList.toggle('liked');
+      cntEl.textContent = liked ? (num + 1) : (num - 1);
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞这条影像' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var faved = favBtn.classList.toggle('faved');
+      favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已收藏，可在个人中心查看' : '已取消收藏');
+    }
+  });
+
+  /* ---------- 评论展开 ---------- */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentMore = document.getElementById('commentMore');
+  commentToggle.addEventListener('click', function(){
+    var open = commentMore.classList.toggle('open');
+    commentToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    commentToggle.textContent = open ? '收起点评' : '展开完整点评';
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var expanded = q.getAttribute('aria-expanded') === 'true';
+    var panel = q.nextElementSibling;
+    q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    panel.classList.toggle('open', !expanded);
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (subEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com。';
+      subMsg.style.color = '#c8410f';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，下一期影像周报将发送到 ' + val + '。';
+    subMsg.style.color = 'var(--brand-dark)';
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注大成视频');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(ta);
+      showToast('链接已复制到剪贴板');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.dachengshipin.example/#website",
+      "url": "https://www.dachengshipin.example/",
+      "name": "大成视频",
+      "alternateName": "大成视频高清影像平台",
+      "description": "大成视频是集高清影像播放、短视频创作与影视资源检索于一体的影像内容平台。",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.dachengshipin.example/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.dachengshipin.example/#organization",
+      "name": "大成视频",
+      "url": "https://www.dachengshipin.example/",
+      "logo": "https://www.dachengshipin.example/logo.png",
+      "description": "大成视频提供高清影像资源检索、专题片与纪录片观看、创作工坊与影像社区服务。",
+      "foundingDate": "2019",
+      "sameAs": [
+        "https://www.dachengshipin.example/community",
+        "https://www.dachengshipin.example/journal"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "大成视频需要安装客户端吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要，大成视频网页端在主流浏览器中即可完整使用播放、检索与创作工坊功能，手机端也直接通过浏览器访问并自适应排版。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "影像库里的素材可以直接用于商业项目吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "每条条目都标注了授权范围与有效期，标注为可商用的素材在有效期内可用于商业成片，发布前请在个人中心核对授权记录。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "创作工坊导出会不会明显压缩画质？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "工坊提供按分辨率与码率手动指定的导出选项，可按目标发布平台选择档位并预览单帧画质后再批量输出。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
